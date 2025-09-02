@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulario de Pasión Culinaria</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fffaf0;
+      color: #4e342e;
+    }
+
+    .form-wrapper {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-header {
+      background-image: url('https://images.unsplash.com/photo-1506354666786-959d6d497f1a');
+      background-size: cover;
+      background-position: center;
+      padding: 4rem 2rem;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    .form-header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    .form-body {
+      padding: 2rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 1.2rem;
+    }
+
+    label span {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid #d7ccc8;
+      border-radius: 8px;
+      font-size: 1rem;
+      background-color: #fff8f5;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      width: 100%;
+      background-color: #ff7043;
+      color: white;
+      padding: 0.9rem;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #e64a19;
+    }
+
+    .footer-img {
+      width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .form-header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-wrapper">
+    <div class="form-header">
+      <h1>🍳 ¡Comparte tu Pasión Culinaria!</h1>
+      <p>Queremos conocerte mejor</p>
+    </div>
+
+    <form action="https://formspree.io/f/mdkdrkvk" method="POST" class="form-body">
+      <label>
+        <span>📧 Tu correo electrónico:</span>
+        <input type="email" name="email" placeholder="ejemplo@correo.com" required>
+      </label>
+
+      <label>
+        <span>👤 ¿Cuál es tu nombre?</span>
+        <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+      </label>
+
+      <label>
+        <span>🎂 ¿Cuántos años tienes?</span>
+        <input type="number" name="edad" min="10" max="100" placeholder="Ej: 20" required>
+      </label>
+
+      <label>
+        <span>🍴 ¿Por qué decidiste estudiar gastronomía?</span>
+        <textarea name="motivacion" placeholder="Cuéntanos tu historia..." required></textarea>
+      </label>
+
+      <label>
+        <span>🍜 ¿Qué tipo de comida prefieres?</span>
+        <select name="tipo_comida" required>
+          <option value="">-- Selecciona una opción --</option>
+          <option value="mexicana">Comida Mexicana</option>
+          <option value="italiana">Comida Italiana</option>
+          <option value="asiatica">Comida Asiática</option>
+          <option value="postres">Postres y Repostería</option>
+          <option value="gourmet">Alta Cocina / Gourmet</option>
+          <option value="vegetariana">Vegetariana / Vegana</option>
+        </select>
+      </label>
+
+      <label>
+        <span>📅 ¿Cuándo quieres agendar tu cita?</span>
+        <input type="date" name="fecha_cita" required>
+      </label>
+
+      <button type="submit">🍽️ Enviar Respuestas</button>
+    </form>
+
+    <img class="footer-img" src="https://images.unsplash.com/photo-1514516873439-d295879c9d4d" alt="Comida deliciosa">
+  </div>
+
+</body>
+</html>

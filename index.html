@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restaurante Disney - Platillos Mágicos</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f7f2;
+            color: #333;
+        }
+        header {
+            background-color: #f39c12;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            text-transform: uppercase;
+        }
+        header a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        .container {
+            width: 80%;
+            margin: 30px auto;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            text-align: center;
+            color: #34495e;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        .dish-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .dish-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .dish-item:hover {
+            transform: translateY(-10px);
+        }
+        .dish-item img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .dish-item h3 {
+            font-size: 1.4em;
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+        .dish-item p {
+            font-size: 1em;
+            color: #7f8c8d;
+        }
+        /* Estilos para la sección ofertas */
+        .offers-section {
+            background-color: #fefefe;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .offers-section h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .offers-section p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        .offers-list {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .offers-list li {
+            margin: 10px 0;
+        }
+        .offers-list a {
+            text-decoration: none;
+            color: white;
+            background-color: #007ACC;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        .offers-list a:hover {
+            background-color: #005A99;
+        }
+        .footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Restaurante Disney - Platillos Mágicos
+        <div>
+            <a href="postres.html">Postres</a>
+            <a href="bebidas.html">Bebidas</a>
+            <a href="preguntas.html">Preguntas</a> <!-- Nuevo enlace agregado -->
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- Platillos de Rapunzel -->
+        <div class="section">
+            <h2>Platillos de Rapunzel</h2>
+            <div class="dish-list">
+                <div class="dish-item">
+                    <img src="https://images.unsplash.com/photo-1710445458303-857b8cdab3d0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGxhdG8lMjBkZSUyMGh1ZXZvfGVufDB8fDB8fHww" alt="Huevos a la Flor de Loto" />
+                    <h3>Huevos a la Flor de Loto</h3>
+                    <p>Inspirado en el delicioso desayuno que Rapunzel disfruta en su torre, un platillo lleno de frescura y sabor.</p>
+                </div>
+                <div class="dish-item">
+                    <img src="https://media.istockphoto.com/id/585769692/es/foto/deliciosos-espaguetis-servidos-en-un-plato-negro.jpg?s=612x612&w=0&k=20&c=wTvUuNJWr0kZs8wo69Kf_kHSkLgWhUl7Z8blaEpc6d8=" alt="Pasta Rapunzel" />
+                    <h3>Pasta a la Flor</h3>
+                    <p>Un platillo mágico con pasta fresca y una salsa cremosa de hierbas, ¡perfecto para una comida de cuento!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Platillos de Cenicienta -->
+        <div class="section">
+            <h2>Platillos de Cenicienta</h2>
+            <div class="dish-list">
+                <div class="dish-item">
+                    <img src="https://recetinas.com/wp-content/uploads/2017/08/sopa-de-calabaza.jpg" alt="Sopa de Calabaza Cenicienta" />
+                    <h3>Sopa de Calabaza Real</h3>
+                    <p>La clásica sopa de calabaza servida con un toque real. Un platillo reconfortante y lleno de sabor.</p>
+                </div>
+                <div class="dish-item">
+                    <img src="https://facilycasero.com/wp-content/uploads/2023/03/al-horno-pollo_post_1.jpg" alt="Pollo Cenicienta" />
+                    <h3>Pollo al Horno con Especias</h3>
+                    <p>Un delicioso pollo horneado con especias secretas, ¡el banquete perfecto para cualquier princesa!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Platillos de Ratatouille -->
+        <div class="section">
+            <h2>Platillos de Ratatouille</h2>
+            <div class="dish-list">
+                <div class="dish-item">
+                    <img src="https://images.ctfassets.net/0e6jqcgsrcye/4teTkS26yJgQ4N30ofmyhX/6bac71f57dcd410d3529f9eb9c2445e8/summerratatouille_thumbnail.jpg" alt="Ratatouille" />
+                    <h3>Ratatouille Clásico</h3>
+                    <p>El famoso platillo de la película, con una mezcla de vegetales frescos y una salsa perfecta.</p>
+                </div>
+                <div class="dish-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7JzyTGG8TXXjwfB8vqR4KKL8pTdmUhG1C6Q&s" alt="Pato Ratatouille" />
+                    <h3>Pato a la Naranja</h3>
+                    <p>Un elegante plato de pato servido con una salsa de naranja, inspirado por el chef Gusteau.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Platillos de La Princesa y el Sapo -->
+        <div class="section">
+            <h2>Platillos de La Princesa y el Sapo</h2>
+            <div class="dish-list">
+                <div class="dish-item">
+                    <img src="https://cdn.shopify.com/s/files/1/0003/1916/0381/files/pescado_asado_600x600.jpg?v=1622054600" alt="Pescado a la Parrilla" />
+                    <h3>Pescado a la Parrilla</h3>
+                    <p>Un platillo fresco y delicioso, preparado con los ingredientes más frescos del mercado de Nueva Orleans.</p>
+                </div>
+                <div class="dish-item">
+                    <img src="https://wp-content.miviaje.com/2019/06/pltao-nueva-orleans.jpg" alt="Gumbo Tiana" />
+                    <h3>Gumbo Tradicional</h3>
+                    <p>Un estofado tradicional de mariscos y carne, tan sabroso como el que Tiana sirve en su restaurante.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Platillos de Cars -->
+        <div class="section">
+            <h2>Platillos de Cars</h2>
+            <div class="dish-list">
+                <div class="dish-item">
+                    <img src="https://www.pequerecetas.com/wp-content/uploads/2020/10/tacos-mexicanos.jpg" alt="Tacos Cars" />
+                    <h3>Tacos Rápidos de Carne</h3>
+                    <p>Inspirados en los tacos rápidos que disfrutan los autos en Radiator Springs. Sabor picante y directo.</p>
+                </div>
+                <div class="dish-item">
+                    <img src="https://cdn.unotv.com/images/2024/09/pizza-pepperoni-no-existe-italia-152140-1024x576.jpeg" alt="Pizza Cars" />
+                    <h3>Pizza Rápida de Pepperoni</h3>
+                    <p>La pizza perfecta para un almuerzo veloz antes de la carrera. ¡Deliciosa y cargada de sabor!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- NUEVA SECCIÓN: Ofertas -->
+        <div class="section offers-section">
+            <h2>Ofertas</h2>
+            <p>Haz clic en los enlaces para descargar los trípticos con nuestras ofertas especiales en PDF:</p>
+            <ul class="offers-list">
+                <li><a href="CARTA.pdf" download>Descargar Tríptico 1</a></li>
+                <li><a href="PROMOCIÓN.pdf" download>Descargar Tríptico 2</a></li>
+                <li><a href="MADRES.pdf" download>Descargar Tríptico 3</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Restaurante Disney - Platillos Mágicos | Todos los derechos reservados</p>
+    </div>
+
+</body>
+</html>

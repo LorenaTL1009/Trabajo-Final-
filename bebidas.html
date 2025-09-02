@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Disney - Bebidas Mágicas</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f7f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f39c12;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            text-transform: uppercase;
+        }
+        .container {
+            width: 80%;
+            margin: 30px auto;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            text-align: center;
+            color: #34495e;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        .drink-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .drink-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .drink-item:hover {
+            transform: translateY(-10px);
+        }
+        .drink-item img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .drink-item h3 {
+            font-size: 1.4em;
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+        .drink-item p {
+            font-size: 1em;
+            color: #7f8c8d;
+        }
+        .footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Restaurante Disney - Bebidas Mágicas
+    </header>
+
+    <div class="container">
+        
+        <!-- Bebidas de Rapunzel -->
+        <div class="section">
+            <h2>Bebidas de Rapunzel</h2>
+            <div class="drink-list">
+                <div class="drink-item">
+                    <img src="https://www.infobae.com/resizer/v2/IDNEPYYXRJBFHBLLZZ5BO5OJDY.jpg?auth=dad66630ffc1b14e481b147e19b61f8c5600fa5bc65202fd671c31ab759f8981&smart=true&width=350&height=196&quality=85" alt="Jugo de Flor Rapunzel">
+                    <h3>Jugo de Flor de Loto</h3>
+                    <p>Un jugo fresco y floral inspirado en el mágico jardín de Rapunzel, lleno de colores vibrantes.</p>
+                </div>
+                <div class="drink-item">
+                    <img src="https://7diasdesabor.com/wp-content/uploads/2022/05/limonada-de-fresas-congeladas.jpg" alt="Batido Rapunzel">
+                    <h3>Batido Mágico de Fresa</h3>
+                    <p>Un batido cremoso y delicioso con fresas frescas, ideal para un toque de dulzura y magia.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bebidas de Cenicienta -->
+        <div class="section">
+            <h2>Bebidas de Cenicienta</h2>
+            <div class="drink-list">
+                <div class="drink-item">
+                    <img src="https://www.piloncilloyvainilla.com/wp-content/uploads/2022/04/cucumber-agua-fresca-7-1360x2040.jpg" alt="Refresco Cenicienta">
+                    <h3>Refresco de Limón y Menta</h3>
+                    <p>Un refresco burbujeante y refrescante, digno de una princesa que se prepara para el baile.</p>
+                </div>
+                <div class="drink-item">
+                    <img src="https://cdn.milenio.com/uploads/media/2021/08/08/razon-debes-beber-jugo-naranja.jpg" alt="Jugo Cenicienta">
+                    <h3>Jugo de Naranja Real</h3>
+                    <p>Un jugo 100% natural de naranja, ideal para una princesa en su camino hacia la magia.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bebidas de Ratatouille -->
+        <div class="section">
+            <h2>Bebidas de Ratatouille</h2>
+            <div class="drink-list">
+                <div class="drink-item">
+                    <img src="https://descorcha.com/img/ybc_blog/post/1738072462758.jpg" alt="Vino Ratatouille">
+                    <h3>Vino de Uva Agridulce</h3>
+                    <p>Un vino suave y delicioso, perfecto para acompañar una comida gourmet como la que prepara Gusteau.</p>
+                </div>
+                <div class="drink-item">
+                    <img src="https://www.losvinos.com.ar/wp-content/uploads/2020/09/agua-lavanda-1200x1200.jpg" alt="Agua Ratatouille">
+                    <h3>Agua Fresca de Lavanda</h3>
+                    <p>Una bebida refrescante con un toque floral, inspirada en los sabores franceses de Ratatouille.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bebidas de La Princesa y el Sapo -->
+        <div class="section">
+            <h2>Bebidas de La Princesa y el Sapo</h2>
+            <div class="drink-list">
+                <div class="drink-item">
+                    <img src="https://healthysimpleyum.com/wp-content/uploads/2024/04/agua-de-jamaica-recipe-scaled.jpg">
+                    <h3>Refresco de Jamaica y Limón</h3>
+                    <p>Una mezcla refrescante de jamaica con un toque de limón, perfecta para disfrutar en el barrio de Nueva Orleans.</p>
+                </div>
+                <div class="drink-item">
+                    <img src="https://peopleenespanol.com/thmb/QuFWsyBXRi0J10vhyTItvkw4dMo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/1-Aguas-con-infusiones-2000-c6959a1bbd5540f68357ff5be151a4b3.jpg" alt="Cóctel Tiana">
+                    <h3>Cóctel de Pura Magia</h3>
+                    <p>Un cóctel de frutas tropicales, digno del restaurante que Tiana siempre soñó.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bebidas de Cars -->
+        <div class="section">
+            <h2>Bebidas de Cars</h2>
+            <div class="drink-list">
+                <div class="drink-item">
+                    <img src="https://www.topgastronomico.es/wp-content/uploads/2022/08/AdobeStock_273415269-scaled.jpeg" alt="Batido Cars">
+                    <h3>Batido Rápido de Fresa</h3>
+                    <p>Un batido rápido y delicioso, ideal para disfrutar antes de una gran carrera, ¡como Lightning McQueen!</p>
+                </div>
+                <div class="drink-item">
+                    <img src="https://media.gq.com.mx/photos/5fe78a245d174b43c29bcc5d/master/w_1600%2Cc_limit/cocteles%2520variados.jpg" alt="Refresco Cars">
+                    <h3>Refresco de Cítricos</h3>
+                    <p>Un refresco energizante y burbujeante, ¡listo para mantenerte a toda velocidad!</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Restaurante Disney - Bebidas Mágicas | Todos los derechos reservados</p>
+    </div>
+
+</body>
+</html>

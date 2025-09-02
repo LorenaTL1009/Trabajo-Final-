@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Disney - Postres Mágicos</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f7f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #f39c12;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            text-transform: uppercase;
+        }
+        .container {
+            width: 80%;
+            margin: 30px auto;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            text-align: center;
+            color: #34495e;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        .dessert-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .dessert-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .dessert-item:hover {
+            transform: translateY(-10px);
+        }
+        .dessert-item img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .dessert-item h3 {
+            font-size: 1.4em;
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+        .dessert-item p {
+            font-size: 1em;
+            color: #7f8c8d;
+        }
+        .footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Restaurante Disney - Postres Mágicos
+    </header>
+
+    <div class="container">
+        
+        <!-- Postres de Rapunzel -->
+        <div class="section">
+            <h2>Postres de Rapunzel</h2>
+            <div class="dessert-list">
+                <div class="dessert-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaSo6H2r0HgqkwHs785IPYatknkm5xfb1xRA&s" alt="Pastel Rapunzel">
+                    <h3>Pastel de Flores Mágicas</h3>
+                    <p>Un pastel suave con un toque floral y un glaseado delicado, inspirado en las flores que Rapunzel recoge en su torre.</p>
+                </div>
+                <div class="dessert-item">
+                    <img src="https://content.elmueble.com/medio/2024/02/26/-crepes-de-chocolate-con-frutas_241c52ea_240226223923_1500x2000.jpg" alt="Crepas Rapunzel">
+                    <h3>Crepas de Frutas Silvestres</h3>
+                    <p>Delicadas crepas rellenas de frutas frescas, al estilo de los deliciosos desayunos en la torre de Rapunzel.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Postres de Cenicienta -->
+        <div class="section">
+            <h2>Postres de Cenicienta</h2>
+            <div class="dessert-list">
+                <div class="dessert-item">
+                    <img src="https://www.splenda.com/wp-content/uploads/2020/05/pumpkin-pie-2000x1000.jpg" alt="Pastel Cenicienta">
+                    <h3>Pastel de Calabaza Real</h3>
+                    <p>Un pastel esponjoso de calabaza, digno del gran baile al que asistió Cenicienta.</p>
+                </div>
+                <div class="dessert-item">
+                    <img src="https://especiasmontero.com/wp-content/uploads/2019/07/Galletas-de-Azucar-1.jpg" alt="Galletas Cenicienta">
+                    <h3>Galletas de Azúcar Mágicas</h3>
+                    <p>Suaves galletas de azúcar con un toque de vainilla, como las que Cenicienta prepara para su gran noche.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Postres de Ratatouille -->
+        <div class="section">
+            <h2>Postres de Ratatouille</h2>
+            <div class="dessert-list">
+                <div class="dessert-item">
+                    <img src="https://www.hola.com/horizon/landscape/3643a77b52ae-tarta-frambu-adobe-t.jpg" alt="Tarta Ratatouille">
+                    <h3>Tarta de Frambuesa Francesa</h3>
+                    <p>Una tarta de frambuesa con una capa de crema suave, inspirada en la cocina francesa de Gusteau.</p>
+                </div>
+                <div class="dessert-item">
+                    <img src="https://www.recetasnestle.com.mx/sites/default/files/srh_recipes/e7ca10239acb5a4a17046308a2eb107e.png" alt="Mousse Ratatouille">
+                    <h3>Mousse de Chocolate Oscuro</h3>
+                    <p>Un mousse de chocolate oscuro, cremoso y elegante, perfecto para los amantes de la alta cocina.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Postres de La Princesa y el Sapo -->
+        <div class="section">
+            <h2>Postres de La Princesa y el Sapo</h2>
+            <div class="dessert-list">
+                <div class="dessert-item">
+                    <img src="https://images.aws.nestle.recipes/original/2024_10_18T11_18_16_badun_images.badun.es_ab713d48a93a_tarta_de_limon.jpg" alt="Tarta Tiana">
+                    <h3>Tarta de Limón y Merengue</h3>
+                    <p>Una tarta refrescante con limón y un suave merengue, inspirada en el restaurante de Tiana en Nueva Orleans.</p>
+                </div>
+                <div class="dessert-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdx88oq60LnQ7oxwe8TZjsE_dkfDukmzWanw&s" alt="Pastel Tiana">
+                    <h3>Pastel de Vainilla y Caramelo</h3>
+                    <p>Un pastel de vainilla cubierto con caramelo derretido, un homenaje a los dulces tradicionales de la ciudad.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Postres de Cars -->
+        <div class="section">
+            <h2>Postres de Cars</h2>
+            <div class="dessert-list">
+                <div class="dessert-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkZAjjXKTIm5m40lQfl53A9Yvr67vu30J-Xg&s" alt="Helado Cars">
+                    <h3>Helado de Fresa Rápido</h3>
+                    <p>Un helado rápido y delicioso, perfecto para disfrutar después de una carrera al estilo de Lightning McQueen.</p>
+                </div>
+                <div class="dessert-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZssZkVsIBDka14mfgrXd4drGuEIjP5JY4yQ&s" alt="Tarta Cars">
+                    <h3>Tarta de Manzana y Canela</h3>
+                    <p>Una tarta casera de manzana y canela, perfecta para compartir después de un gran día de carreras.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Restaurante Disney - Postres Mágicos | Todos los derechos reservados</p>
+    </div>
+
+</body>
+</html>
